@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@layer base {
+  body { @apply bg-[#f6f7f2] text-[#10201a] antialiased; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+  main { @apply mx-auto max-w-6xl px-4 py-6 sm:px-6; }
+  h1 { @apply mb-4 text-3xl font-extrabold tracking-tight; }
+  p { @apply my-3; }
+  input, select { @apply w-full min-w-0 rounded-xl border border-black/10 bg-[#f6f7f2] px-4 py-3 text-[#10201a] focus:border-emerald-600 focus:outline-2 focus:outline-emerald-600/30; }
+  button { @apply cursor-pointer rounded-xl bg-emerald-700 px-5 py-2.5 font-semibold text-white transition hover:-translate-y-0.5 hover:bg-emerald-800 disabled:translate-y-0 disabled:cursor-default disabled:opacity-40; }
+  form { @apply grid gap-3; }
+}
+@layer components {
+  .card { @apply rounded-3xl border border-black/5 bg-white p-5 shadow-[0_8px_30px_rgb(0,0,0,0.05)]; }
+  .row { @apply my-3 flex flex-wrap items-center gap-3 rounded-2xl border border-black/5 bg-white p-4 shadow-sm; }
+  .row > span { @apply min-w-52 flex-1 break-words; }
+  .badge { @apply rounded-full bg-lime-100 px-3 py-1 text-xs font-bold text-emerald-900; }
+  .error { @apply rounded-xl bg-red-50 p-3 text-red-700; }
+  .pitch { background: linear-gradient(90deg, transparent 49.6%, #ffffff90 49.6% 50.4%, transparent 50.4%),
+    radial-gradient(circle, transparent 24%, #ffffff90 25% 26%, transparent 27%),
+    repeating-linear-gradient(90deg, #15803d 0 10%, #166534 10% 20%); }
+}
